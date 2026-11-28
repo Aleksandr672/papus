@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Игрушка Папус — мем-легенда | Музыка Фиксиков</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Unbounded:wght@700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <span class="sparkle" style="top:15%; left:8%;">✨</span>
+    <span class="sparkle" style="top:70%; left:5%; animation-delay:-3s; font-size:1rem;">✨</span>
+    <span class="sparkle" style="top:25%; right:6%; animation-delay:-6s;">⭐</span>
+
+    <main class="card">
+        <div class="toy-showcase">
+            <div class="toy-stage">
+                <div class="ring ring-1"></div>
+                <div class="ring ring-2"></div>
+                <div class="toy-figure">
+                    <!-- SVG-персонаж Папус -->
+                    <svg class="papa-svg" viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg" aria-label="Игрушка Папус">
+                        <path d="M40 200 Q40 150 100 145 Q160 150 160 200 Z" fill="#4a9eab"/>
+                        <path d="M82 148 L100 172 L118 148" fill="#3a7d88"/>
+                        <rect x="88" y="130" width="24" height="22" fill="#f5c99b"/>
+                        <ellipse cx="100" cy="90" rx="52" ry="56" fill="#f5c99b"/>
+                        <ellipse cx="47" cy="102" rx="7" ry="12" fill="#f5c99b"/>
+                        <ellipse cx="153" cy="102" rx="7" ry="12" fill="#f5c99b"/>
+                        <path d="M46 80 Q42 32 100 28 Q158 32 154 80 Q152 52 100 48 Q48 52 46 80" fill="#5a3d2b"/>
+                        <ellipse cx="100" cy="46" rx="50" ry="26" fill="#5a3d2b"/>
+                        <ellipse cx="53" cy="88" rx="5" ry="14" fill="#5a3d2b"/>
+                        <ellipse cx="147" cy="88" rx="5" ry="14" fill="#5a3d2b"/>
+                        <path d="M64 77 Q78 71 90 76" fill="none" stroke="#3d2817" stroke-width="3.5" stroke-linecap="round"/>
+                        <path d="M110 76 Q122 71 136 77" fill="none" stroke="#3d2817" stroke-width="3.5" stroke-linecap="round"/>
+                        <circle cx="78" cy="98" r="18" fill="rgba(255,255,255,0.35)" stroke="#2d2a24" stroke-width="3"/>
+                        <circle cx="122" cy="98" r="18" fill="rgba(255,255,255,0.35)" stroke="#2d2a24" stroke-width="3"/>
+                        <line x1="96" y1="98" x2="104" y2="98" stroke="#2d2a24" stroke-width="3"/>
+                        <circle cx="78" cy="100" r="4" fill="#2d2a24"/>
+                        <circle cx="122" cy="100" r="4" fill="#2d2a24"/>
+                        <circle cx="80" cy="98" r="1.2" fill="#fff"/>
+                        <circle cx="124" cy="98" r="1.2" fill="#fff"/>
+                        <path d="M96 108 Q100 118 104 108" fill="none" stroke="#c99560" stroke-width="2.5" stroke-linecap="round"/>
+                        <path d="M82 128 Q100 142 118 128" fill="none" stroke="#2d2a24" stroke-width="3" stroke-linecap="round"/>
+                        <circle cx="63" cy="118" r="7" fill="#e8a87c" opacity="0.45"/>
+                        <circle cx="137" cy="118" r="7" fill="#e8a87c" opacity="0.45"/>
+                    </svg>
+                </div>
+                <div class="badge"><i class="fas fa-fire"></i> Мем из TikTok</div>
+            </div>
+            <div class="rating-badge">
+                <span class="stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></span>
+                <span>4.9 · 1 243 отзыва</span>
+            </div>
+        </div>
+
+        <div class="info">
+            <span class="eyebrow"><i class="fas fa-crown"></i> Официальный магазин</span>
+            <h1 class="title">Игрушка<br><span class="grad">Папус</span></h1>
+            <p class="tagline">Тот самый Папус, который взорвал TikTok. Оригинальная игрушка из «Фиксиков» — теперь с легендарной песенкой.</p>
+
+            <ul class="features">
+                <li><i class="fas fa-cloud-sun"></i> Гипоаллергенный плюш</li>
+                <li><i class="fas fa-ruler-combined"></i> 35 см уюта</li>
+                <li><i class="fas fa-volume-up"></i> Мурчит и хихикает</li>
+                <li><i class="fas fa-heart"></i> Обнимашки 24/7</li>
+            </ul>
+
+            <!-- Положите fixiki.mp3 рядом с index.html -->
+            <div class="music-box">
+                <span class="note">🎵</span>
+                <span class="label"><i class="fas fa-headphones"></i> Песенка Фиксиков</span>
+                <audio id="fixikiAudio" controls preload="auto" loop>
+                    <source src="fixiki.mp3" type="audio/mpeg">
+                    Ваш браузер не поддерживает аудио.
+                </audio>
+            </div>
+
+            <div class="cta-row">
+                <div class="price">
+                    <span class="old">3 200 ₽</span>
+                    <span class="new">2 490 ₽</span>
+                    <span class="save">Экономия 710 ₽</span>
+                </div>
+                <button class="btn-buy" id="buyButton" type="button">
+                    <i class="fas fa-shopping-cart"></i> Забрать Папуса <i class="fas fa-arrow-right"></i>
+                </button>
+            </div>
+
+            <div class="meta">
+                <div><i class="fas fa-truck-fast"></i> Доставка за 1 день</div>
+                <div><i class="fas fa-shield-halved"></i> Гарантия 1 год</div>
+                <div><i class="fas fa-rotate-left"></i> Возврат 30 дней</div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Модальное окно оплаты -->
+    <div class="modal-overlay" id="paymentModal">
+        <div class="modal">
+            <button class="close" id="closeModal" aria-label="Закрыть">&times;</button>
+            <h3><i class="fas fa-lock" style="color:#e0722c;"></i> Оплата заказа</h3>
+            <p class="subtitle">Игрушка «Папус» — <strong>2 490 ₽</strong></p>
+
+            <div class="card-preview">
+                <div class="card-chip"></div>
+                <div class="card-brand">
+                    <i class="fab fa-cc-visa" style="opacity:0.9;"></i>
+                    <i class="fab fa-cc-mastercard" style="opacity:0.9;"></i>
+                </div>
+                <div class="card-number-preview" id="cardNumPreview">•••• •••• •••• ••••</div>
+                <div class="card-bottom">
+                    <div>
+                        <div class="card-lbl">Владелец</div>
+                        <div class="card-name-preview" id="cardNamePreview">ИМЯ ФАМИЛИЯ</div>
+                    </div>
+                    <div>
+                        <div class="card-lbl">Срок</div>
+                        <div class="card-exp-preview" id="cardExpPreview">MM/YY</div>
+                    </div>
+                </div>
+            </div>
+
+            <form id="cardForm" novalidate>
+                <div class="field">
+                    <label for="cardNumber">Номер карты</label>
+                    <input type="text" id="cardNumber" placeholder="0000 0000 0000 0000" maxlength="19" inputmode="numeric" autocomplete="cc-number" required>
+                </div>
+                <div class="field">
+                    <label for="cardName">Имя владельца</label>
+                    <input type="text" id="cardName" placeholder="IVAN IVANOV" autocomplete="cc-name" required>
+                </div>
+                <div class="field-row">
+                    <div class="field">
+                        <label for="cardExp">Срок действия</label>
+                        <input type="text" id="cardExp" placeholder="MM/YY" maxlength="5" inputmode="numeric" autocomplete="cc-exp" required>
+                    </div>
+                    <div class="field">
+                        <label for="cardCvv">CVV</label>
+                        <input type="password" id="cardCvv" placeholder="•••" maxlength="3" inputmode="numeric" autocomplete="cc-csc" required>
+                    </div>
+                </div>
+                <button type="submit" class="pay-btn" id="payCard">
+                    <i class="fas fa-lock"></i> Оплатить 2 490 ₽
+                </button>
+                <div class="test-note">
+                    <i class="fas fa-shield-halved"></i> Демо-форма. Реальные данные не отправляются.
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <div class="toast" id="toast"><i class="fas fa-check-circle"></i> <span>Папус уже летит к вам!</span></div>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const buyBtn = document.getElementById('buyButton');
+            const modal = document.getElementById('paymentModal');
+            const closeModal = document.getElementById('closeModal');
+            const toast = document.getElementById('toast');
+            const audio = document.getElementById('fixikiAudio');
+
+            const cardNumber = document.getElementById('cardNumber');
+            const cardName = document.getElementById('cardName');
+            const cardExp = document.getElementById('cardExp');
+            const cardCvv = document.getElementById('cardCvv');
+            const cardNumPreview = document.getElementById('cardNumPreview');
+            const cardNamePreview = document.getElementById('cardNamePreview');
+            const cardExpPreview = document.getElementById('cardExpPreview');
+
+            buyBtn.addEventListener('click', () => {
+                modal.classList.add('active');
+                if (audio.paused) audio.play().catch(() => {});
+            });
+            closeModal.addEventListener('click', () => modal.classList.remove('active'));
+            modal.addEventListener('click', (e) => { if (e.target === modal) modal.classList.remove('active'); });
+
+            cardNumber.addEventListener('input', (e) => {
+                let v = e.target.value.replace(/\D/g, '').slice(0, 16);
+                e.target.value = v.replace(/(.{4})/g, '$1 ').trim();
+                cardNumPreview.textContent = e.target.value || '•••• •••• •••• ••••';
+            });
+
+            cardName.addEventListener('input', (e) => {
+                e.target.value = e.target.value.replace(/[^a-zA-Zа-яА-ЯёЁ\s]/g, '').toUpperCase().slice(0, 26);
+                cardNamePreview.textContent = e.target.value || 'ИМЯ ФАМИЛИЯ';
+            });
+
+            cardExp.addEventListener('input', (e) => {
+                let v = e.target.value.replace(/\D/g, '').slice(0, 4);
+                if (v.length >= 3) v = v.slice(0, 2) + '/' + v.slice(2);
+                else if (v.length === 2 && e.target.value.length > (cardExp.dataset.prev?.length || 0)) v += '/';
+                e.target.value = v;
+                cardExp.dataset.prev = v;
+                cardExpPreview.textContent = v || 'MM/YY';
+            });
+
+            cardCvv.addEventListener('input', (e) => {
+                e.target.value = e.target.value.replace(/\D/g, '').slice(0, 3);
+            });
+
+            function luhn(num) {
+                let sum = 0, alt = false;
+                for (let i = num.length - 1; i >= 0; i--) {
+                    let n = parseInt(num[i], 10);
+                    if (alt) { n *= 2; if (n > 9) n -= 9; }
+                    sum += n; alt = !alt;
+                }
+                return sum % 10 === 0;
+            }
+
+            document.getElementById('cardForm').addEventListener('submit', (e) => {
+                e.preventDefault();
+                const num = cardNumber.value.replace(/\s/g, '');
+                if (num.length < 16) return alert('Введите 16 цифр номера карты');
+                if (!luhn(num)) return alert('Неверный номер карты (проверка Луна)\n\n💡 Для теста: 4111 1111 1111 1111');
+                if (cardName.value.trim().length < 3) return alert('Введите имя владельца карты');
+
+                const expMatch = cardExp.value.match(/^(\d{2})\/(\d{2})$/);
+                if (!expMatch) return alert('Введите срок в формате MM/YY');
+                const month = parseInt(expMatch[1], 10);
+                const year = parseInt('20' + expMatch[2], 10);
+                const now = new Date();
+                if (month < 1 || month > 12) return alert('Неверный месяц');
+                if (year < now.getFullYear() || (year === now.getFullYear() && month < now.getMonth() + 1)) {
+                    return alert('Срок действия карты истёк');
+                }
+                if (cardCvv.value.length !== 3) return alert('Введите 3 цифры CVV');
+
+                const btn = document.getElementById('payCard');
+                const originalHTML = btn.innerHTML;
+                btn.innerHTML = '<i class="fas fa-spinner fa-spin"></i> Обработка платежа...';
+                btn.disabled = true;
+
+                setTimeout(() => {
+                    modal.classList.remove('active');
+                    toast.querySelector('span').textContent = '✅ Оплата прошла! Папус уже в пути!';
+                    toast.classList.add('show');
+                    setTimeout(() => toast.classList.remove('show'), 4000);
+
+                    document.getElementById('cardForm').reset();
+                    cardNumPreview.textContent = '•••• •••• •••• ••••';
+                    cardNamePreview.textContent = 'ИМЯ ФАМИЛИЯ';
+                    cardExpPreview.textContent = 'MM/YY';
+                    btn.innerHTML = originalHTML;
+                    btn.disabled = false;
+                }, 1800);
+            });
+
+            const stage = document.querySelector('.toy-stage');
+            const rings = document.querySelectorAll('.ring');
+            if (window.matchMedia('(hover: hover)').matches) {
+                stage.addEventListener('mousemove', (e) => {
+                    const rect = stage.getBoundingClientRect();
+                    const x = (e.clientX - rect.left) / rect.width - 0.5;
+                    const y = (e.clientY - rect.top) / rect.height - 0.5;
+                    rings.forEach((ring, i) => {
+                        const strength = (i + 1) * 6;
+                        ring.style.transform = `translate(${x * strength}px, ${y * strength}px)`;
+                    });
+                });
+                stage.addEventListener('mouseleave', () => rings.forEach(r => r.style.transform = ''));
+            }
+        });
+    </script>
+</body>
+</html>
